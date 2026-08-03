@@ -1,5 +1,14 @@
 ![GitHub last commit](https://img.shields.io/github/last-commit/IndrajeetBohra/udemy-fullstack)
 ![GitHub repo size](https://img.shields.io/github/repo-size/IndrajeetBohra/udemy-fullstack)
+![GitHub top language](https://img.shields.io/github/languages/top/IndrajeetBohra/udemy-fullstack)
+![GitHub language count](https://img.shields.io/github/languages/count/IndrajeetBohra/udemy-fullstack)
+
+![Status](https://img.shields.io/badge/Status-Learning-blue)
+![Status](https://img.shields.io/badge/Status-In%20Progress-blue)
+![Course](https://img.shields.io/badge/Udemy-Full--Stack-purple)
+![Language](https://img.shields.io/badge/Language-JavaScript-yellow)
+![License](https://img.shields.io/badge/Purpose-Learning-success)
+
 ![License](https://img.shields.io/badge/License-Educational-blue)
 
 # Full Stack Web Development Bootcamp
