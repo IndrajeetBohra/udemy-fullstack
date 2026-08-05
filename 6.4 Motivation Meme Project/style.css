@@ -1,0 +1,23 @@
+body {
+  background-color: black;
+  margin: 0px;
+}
+.meme-container {
+  width: 50%;
+  margin-left: 25%;
+  margin-top: 25px;
+}
+img {
+  width: 100%;
+  border: 5px solid white;
+}
+h1 {
+  text-transform: uppercase;
+  margin-bottom: 0px;
+  margin-top: 16px;
+}
+.text {
+  font-family: "Libre Baskerville", serif;
+  color: white;
+  text-align: center;
+}
