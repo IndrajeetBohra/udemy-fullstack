@@ -26,25 +26,24 @@ The course covers both frontend and backend development, starting from web funda
 
 ## Topics Covered
 
-- HTML5
-- CSS3
-- Flexbox & Grid
-- Bootstrap
-- JavaScript (ES6)
-- DOM Manipulation
-- jQuery
-- Git & GitHub
-- Bash
-- Node.js
-- npm
-- Express.js
-- EJS
-- REST APIs
-- SQL
-- PostgreSQL
-- Authentication
-- React
-- Web3 & DApps
+- [x] HTML5
+- [x] CSS3
+- [x] Flexbox & Grid
+- [x] Bootstrap
+- [ ] JavaScript (ES6)
+- [ ] DOM Manipulation
+- [ ] jQuery
+- [ ] Bash
+- [ ] Node.js
+- [ ] Express.js
+- [ ] EJS
+- [ ] Git & GitHub
+- [ ] REST APIs
+- [ ] SQL
+- [ ] PostgreSQL
+- [ ] Authentication
+- [ ] React
+- [ ] Web3 & DApps
 
 ## Repository Structure
 
@@ -60,17 +59,6 @@ Each folder corresponds to a section of the course and contains the related exer
 ## Disclaimer
 
 This repository is intended for educational purposes only. All course content belongs to the original instructor and Udemy. Only my own code, notes, and completed exercises are included here.
-
-## Progress
-
-- [ ] HTML
-- [ ] CSS
-- [ ] JavaScript
-- [ ] Node.js
-- [ ] Express.js
-- [ ] PostgreSQL
-- [ ] React
-- [ ] Web3
 
 ---
 
