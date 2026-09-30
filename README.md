@@ -30,7 +30,7 @@ The course covers both frontend and backend development, starting from web funda
 - [x] CSS3
 - [x] Flexbox & Grid
 - [x] Bootstrap
-- [ ] JavaScript (ES6)
+- [x] JavaScript (ES6)
 - [ ] DOM Manipulation
 - [ ] jQuery
 - [ ] Bash
