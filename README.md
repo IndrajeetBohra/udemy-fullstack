@@ -33,7 +33,7 @@ The course covers both frontend and backend development, starting from web funda
 - [x] JavaScript (ES6)
 - [x] DOM Manipulation
 - [x] jQuery
-- [ ] Bash
+- [x] Bash
 - [ ] Node.js
 - [ ] Express.js
 - [ ] EJS
