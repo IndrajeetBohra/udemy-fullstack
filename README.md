@@ -34,8 +34,8 @@ The course covers both frontend and backend development, starting from web funda
 - [x] DOM Manipulation
 - [x] jQuery
 - [x] Bash
-- [ ] Node.js
-- [ ] Express.js
+- [x] Node.js
+- [x] Express.js
 - [ ] EJS
 - [ ] Git & GitHub
 - [ ] REST APIs
