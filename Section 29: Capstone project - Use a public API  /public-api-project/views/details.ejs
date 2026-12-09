@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><%= book.title %> | Open Library</title>
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+    <div class="container mt-5">
+        <a href="javascript:history.back()" class="btn btn-outline-secondary mb-4">
+            &larr; Go Back
+        </a>
+        <h1><%= book.title %></h1>
+        <h5 class="text-muted mt-2">
+            By
+            <% if (authors.length > 0) { %>
+                <%= authors.map(author => author.name).join(", ") %>
+            <% } else { %>
+                Unknown author
+            <% } %>
+        </h5>
+        <hr>
+
+        <% if (book.covers && book.covers.length > 0) { %>
+            <img
+                src="https://covers.openlibrary.org/b/id/<%= book.covers[0] %>-L.jpg"
+                alt="<%= book.title %> cover"
+                class="img-fluid rounded shadow my-4"
+                style="max-height: 400px;"
+            >
+        <% } else if (searchCover) { %>
+            <img
+                src="https://covers.openlibrary.org/b/id/<%= searchCover %>-L.jpg"
+                alt="<%= book.title %> cover"
+                class="img-fluid rounded shadow my-4"
+                style="max-height: 400px;"
+            >
+        <% } else { %>
+            <p class="text-muted my-4">No cover available.</p>
+        <% } %>
+
+        <h5>First Published</h5>
+        <p>
+            <%= book.first_publish_date || "Publication date unavailable" %>
+        </p>
+
+        <h4>Description</h4>
+        <% if (book.description) { %>
+            <p >
+                <%= typeof book.description === "string"
+                    ? book.description
+                    : book.description.value %>
+            </p>
+        <% } else { %>
+            <p>No description available.</p>
+        <% } %>
+
+        <h4 class="mt-4">Subjects</h4>
+
+        <% if (book.subjects && book.subjects.length > 0) { %>
+            <ul>
+                <% book.subjects.slice(0, 15).forEach(subject => { %>
+                    <li><%= subject %></li>
+                <% }) %>
+            </ul>
+        <% } else { %>
+            <p>No subjects available.</p>
+        <% } %>
+
+        <h3 class="mt-5 mb-3">Available Editions</h3>
+
+        <% if (editions && editions.length > 0) { %>
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered align-middle">
+                    <thead class="table-dark">
+                        <tr>
+                            <th>Title</th>
+                            <th>Publisher</th>
+                            <th>Publication Date</th>
+                            <th>Pages</th>
+                            <th>ISBN</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <% editions.forEach(edition => { %>
+                            <tr>
+                                <td><%= edition.title || "N/A" %></td>
+                                <td>
+                                    <%= edition.publishers
+                                        ? edition.publishers.join(", ")
+                                        : "N/A" %>
+                                </td>
+                                <td><%= edition.publish_date || "N/A" %></td>
+                                <td><%= edition.number_of_pages || "N/A" %></td>
+                                <td>
+                                    <%= edition.isbn_13
+                                        ? edition.isbn_13.join(", ")
+                                        : edition.isbn_10
+                                            ? edition.isbn_10.join(", ")
+                                            : "N/A" %>
+                                </td>
+                            </tr>
+                        <% }) %>
+                    </tbody>
+                </table>
+            </div>
+        <% } else { %>
+            <p>No editions available.</p>
+        <% } %>
+    </div>
+</body>
+</html>
