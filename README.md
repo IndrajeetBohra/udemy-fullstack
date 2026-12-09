@@ -37,13 +37,13 @@ The course covers both frontend and backend development, starting from web funda
 - [x] Node.js
 - [x] Express.js
 - [x] EJS
-- [ ] Git & GitHub
-- [ ] REST APIs
-- [ ] SQL
+- [x] Git & GitHub
+- [x] REST APIs
+- [x] SQL
 - [ ] PostgreSQL
 - [ ] Authentication
-- [ ] React
-- [ ] Web3 & DApps
+- [-] React
+- [-] Web3 & DApps
 
 ## Repository Structure
 
